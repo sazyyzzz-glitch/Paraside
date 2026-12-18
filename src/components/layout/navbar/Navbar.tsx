@@ -120,18 +120,14 @@ export const Navbar = ({
       </header>
 
       <header className="sticky top-0 z-40 flex h-14 items-center justify-between bg-bg pl-4 pr-2 lg:hidden">
-        <Link
-          href="/"
-          className="font-display text-[26px] font-extrabold leading-none"
-        >
-          <Link
-  href="/"
-  className="font-display text-[26px] font-extrabold leading-..."
->
-  PARASIDE
-</Link>
 
-        </Link>
+      <Link
+        href="/"
+        className="font-display text-[26px] font-extrabold leading-none"
+      >
+        PARASIDE
+      </Link>
+
         <div className="flex items-center gap-0.5">
           <ThemeToggle />
           <button
