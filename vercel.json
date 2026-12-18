@@ -4,11 +4,11 @@
   "crons": [
     {
       "path": "/api/cron/fulfillment",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 0 * * *"
     },
     {
       "path": "/api/cron/catalog-sync",
-      "schedule": "*/5 * * * *"
+      "schedule": "0 0 * * *"
     }
   ]
 }
