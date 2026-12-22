@@ -27,14 +27,7 @@ export const Footer = () => {
             Wishlist
           </Link>
           <FooterAccountLink />
-          <Link
-            href="https://github.com/MarcosCamara01/ecommerce-template"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted hover:text-fg"
-          >
-            Source on GitHub
-          </Link>
+  
         </nav>
       </div>
       <p
